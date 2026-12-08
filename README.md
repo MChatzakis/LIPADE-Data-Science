@@ -2,6 +2,12 @@
 
 # LIPADE Data Science
 
+This course is for students in Master 1.
+It covers topics relevant to data analytics for large scale data.
+We start by discussing methods and techniques for data pre-processing (data integration, data cleaning, data summarization), and we then present data analysis techniques (frequent itemsets, clustering, classification) and how they have evolved in response to the requirements of large scale and streaming data analytics. Students participate in group projects, and get hands on experience on the subjects presented in the class.
+
+Prerequisites: good knowledge of databases, good programming skills, basic knowledge of probability and statistics. 
+
 ## Course topics
 
 1. Introduction to Python
