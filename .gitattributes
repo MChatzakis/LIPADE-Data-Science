@@ -1,7 +1,7 @@
-"/Labs/Lab3_SparkSQL, DataFrames, and DataSets/data/products.csv" filter=lfs diff=lfs merge=lfs -text
-"/Labs/Lab3_SparkSQL, DataFrames, and DataSets/data/sales.csv" filter=lfs diff=lfs merge=lfs -text
-"/Labs/Lab3_SparkSQL, DataFrames, and DataSets/data/sales_parquet/*.parquet" filter=lfs diff=lfs merge=lfs -text
-"/Labs/Lab6_Association rules (Frequent Itemset)/online+retail.zip" filter=lfs diff=lfs merge=lfs -text
-"/Labs/Lab6_Association rules (Frequent Itemset)/Online Retail.xlsx" filter=lfs diff=lfs merge=lfs -text
-/Labs/Lab8_Clustering/uber-raw-data-may14.csv filter=lfs diff=lfs merge=lfs -text
-/Labs/Lab8_Clustering/uber-raw-data-may14.txt filter=lfs diff=lfs merge=lfs -text
+"/labs/Lab3_SparkSQL, DataFrames, and DataSets/data/products.csv" filter=lfs diff=lfs merge=lfs -text
+"/labs/Lab3_SparkSQL, DataFrames, and DataSets/data/sales.csv" filter=lfs diff=lfs merge=lfs -text
+"/labs/Lab3_SparkSQL, DataFrames, and DataSets/data/sales_parquet/*.parquet" filter=lfs diff=lfs merge=lfs -text
+"/labs/Lab6_Association rules (Frequent Itemset)/online+retail.zip" filter=lfs diff=lfs merge=lfs -text
+"/labs/Lab6_Association rules (Frequent Itemset)/Online Retail.xlsx" filter=lfs diff=lfs merge=lfs -text
+/labs/Lab8_Clustering/uber-raw-data-may14.csv filter=lfs diff=lfs merge=lfs -text
+/labs/Lab8_Clustering/uber-raw-data-may14.txt filter=lfs diff=lfs merge=lfs -text
