@@ -17,10 +17,8 @@
 
 ## Course information
 
-- Instructor: [instructor name]
-- Contact: [instructor email]
-- Moodle course: [Moodle course link]
-- Moodle materials: [Moodle materials link]
+- Instructor, TA: Prof. Themis Palpanas, Manos Chatzakis
+- Moodle course: [todo](todo)
 
 ## Conda setup
 
@@ -32,4 +30,3 @@ conda activate data-science-lipade
 jupyter lab
 ```
 
-Open a lab notebook and select the `Python 3` kernel from the activated environment. Run its cells in order. Spark runs locally and requires the Java runtime installed by the environment.
