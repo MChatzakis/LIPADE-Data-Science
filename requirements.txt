@@ -1,0 +1,14 @@
+# Notebook runtime (Python 3.11)
+pyspark==3.5.6
+pandas==2.2.3
+numpy==1.26.4
+matplotlib==3.9.4
+scikit-learn==1.5.2
+mlxtend==0.23.4
+openpyxl==3.1.5
+
+# Notebook development and verification
+jupyterlab==4.3.6
+ipykernel==6.29.5
+nbclient==0.10.2
+nbformat==5.10.4

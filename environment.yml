@@ -1,0 +1,9 @@
+name: data-science-lipade
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - openjdk=11
+  - pip
+  - pip:
+      - -r requirements.txt

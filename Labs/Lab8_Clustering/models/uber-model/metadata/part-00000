@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.clustering.GaussianMixtureModel","timestamp":1796728843449,"sparkVersion":"3.5.6","uid":"GaussianMixture_796ce9e616d3","paramMap":{"seed":42,"k":8,"maxIter":20},"defaultParamMap":{"k":2,"aggregationDepth":2,"seed":-5352166210190488667,"tol":0.01,"probabilityCol":"probability","predictionCol":"prediction","maxIter":100,"featuresCol":"features"}}

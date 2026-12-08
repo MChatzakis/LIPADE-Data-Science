@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# Editable course source documents
+*.docx
+*.pptx
+/docs/
+/Project/private/
